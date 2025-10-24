@@ -5,6 +5,10 @@
 # then use this script
 #
 
+git add *
+read -p "Enter a commit msg (short): " commit_msg
+
+git commit -m "$commit_msg"
 git remote add origin git@github.com:<insert_github_username>/<github_repo>.git
 
 # create a main branch, if already exists but different branch
